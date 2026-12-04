@@ -42,7 +42,7 @@ published port; it also asserts the `curl` package used by the self-curl probe.
 
 - `charly.yml` — the `web-layer:` candy entity (description, `require`, `distro`,
   `port`, `service`, `plan`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
