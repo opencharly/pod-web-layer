@@ -7,7 +7,7 @@ phase 2. The candy lives in `charly.yml` at the repo root.
 Canonical files:
 
 - `charly.yml` — the `web-layer:` candy entity (description, `require`,
-  `distro`, `port`, `service`, `plan`).
+  `distro`, `provide`, `service`, `plan`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
