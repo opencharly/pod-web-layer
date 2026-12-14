@@ -29,8 +29,9 @@ web-layer:
                     - curl
                     - iproute2
                     - procps-ng
-        port:
-            - 8080
+        provide:
+            endpoint:
+                port-8080: {port: 8080}
         service:
             - name: fixture-web-nginx
               exec: "/usr/sbin/nginx -g 'daemon off;'"
